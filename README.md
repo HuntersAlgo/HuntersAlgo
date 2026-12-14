@@ -15,7 +15,7 @@ I'm Hunter. HuntersAlgo is one person. I write the strategies, publish the test 
 - **See what is in the suite:** [strategies](https://huntersalgo.com/strategies) and [indicators](https://huntersalgo.com/indicators)
 - **Check the evidence:** [results](https://huntersalgo.com/results) and [methodology](https://huntersalgo.com/methodology)
 - **Install and configure:** [setup guide](https://huntersalgo.com/setup)
-- **Plans and trial terms:** [pricing](https://huntersalgo.com/pricing)
+- **Plans and billing:** [pricing](https://huntersalgo.com/pricing)
 - **Ask me something:** [Discord](https://huntersalgo.com/discord) or [contact](https://huntersalgo.com/contact)
 
 ## Strategies
@@ -97,7 +97,7 @@ Nothing here contains strategy or indicator source. These are the files and writ
 - [Setup guide](https://huntersalgo.com/setup): choose a strategy, install and configure, then evaluate in simulation before deciding whether to trade live.
 - [FAQ](https://huntersalgo.com/faq) and [guides](https://huntersalgo.com/guides) for platform questions.
 - [Discord](https://huntersalgo.com/discord) is the fastest way to reach me. [Email](https://huntersalgo.com/contact) is slower.
-- [Pricing](https://huntersalgo.com/pricing): 3-day trial, card required, billing starts on day 3 unless cancelled. Confirm current terms at checkout.
+- [Pricing](https://huntersalgo.com/pricing): one plan, billed through Whop, cancel any time. No free trial. Confirm current terms at checkout.
 
 ## Risk
 
