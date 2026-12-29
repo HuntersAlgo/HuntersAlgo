@@ -1,29 +1,40 @@
 <p align="center">
-  <a href="https://huntersalgo.com/"><img src="assets/banner.png" alt="HuntersAlgo: automated futures strategies and indicators for NinjaTrader 8" width="100%"></a>
+  <a href="https://huntersalgo.com/"><picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-small.svg">
+    <img src="assets/banner.svg" alt="HuntersAlgo: automated futures strategies for NinjaTrader 8" width="100%">
+  </picture></a>
 </p>
 
-# HuntersAlgo
+<p align="center">
+  <a href="https://huntersalgo.com/"><img src="assets/btn-website.svg" alt="Website" width="152"></a>
+  <a href="https://huntersalgo.com/results"><img src="assets/btn-results.svg" alt="Results" width="152"></a>
+  <a href="https://huntersalgo.com/setup"><img src="assets/btn-setup.svg" alt="Setup guide" width="152"></a>
+  <a href="https://huntersalgo.com/pricing"><img src="assets/btn-pricing.svg" alt="Pricing" width="152"></a>
+  <a href="https://huntersalgo.com/discord"><img src="assets/btn-discord.svg" alt="Discord" width="152"></a>
+</p>
 
-**Automated futures strategies and chart indicators for NinjaTrader 8, with TradingView versions of selected strategies.**
-
-I'm Hunter. HuntersAlgo is one person. I write the strategies, publish the test files behind the numbers, and answer the support email. The software runs on your machine, against your broker connection, with settings you choose. It is not a signals service.
-
-[Website](https://huntersalgo.com/) · [Strategies](https://huntersalgo.com/strategies) · [Indicators](https://huntersalgo.com/indicators) · [Results](https://huntersalgo.com/results) · [Setup](https://huntersalgo.com/setup) · [Discord](https://huntersalgo.com/discord)
-
-## Start here
-
-- **See what is in the suite:** [strategies](https://huntersalgo.com/strategies) and [indicators](https://huntersalgo.com/indicators)
-- **Check the evidence:** [results](https://huntersalgo.com/results), [methodology](https://huntersalgo.com/methodology) and the [published trade logs](https://github.com/HuntersAlgo/huntersalgo-results)
-- **Open one trade log first:** [HunterFlare on GC, V3.2](#one-trade-log-to-open-first)
-- **Install and configure:** [setup guide](https://huntersalgo.com/setup)
-- **Plans and billing:** [pricing](https://huntersalgo.com/pricing)
-- **Ask me something:** [Discord](https://huntersalgo.com/discord) or [contact](https://huntersalgo.com/contact)
+I'm Hunter. HuntersAlgo is one person. I write automated futures strategies and chart indicators for NinjaTrader 8, publish the test files behind the numbers, and answer the support email. The software runs on your machine, against your broker connection, with settings you choose. It is not a signals service, and the published tests are hypothetical, not live returns.
 
 ## Strategies
+
+<p align="center">
+  <a href="https://huntersalgo.com/strategies/the-philosophers"><img src="assets/card-philosophers.svg" alt="The Philosophers: New York open and afternoon sessions, NQ and ES" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterbreakout"><img src="assets/card-breakout.svg" alt="HunterBreakOut: band breakout, NQ and ES" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterema"><img src="assets/card-ema.svg" alt="HunterEMA: EMA crossover, NQ and ES" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/huntergc"><img src="assets/card-gc.svg" alt="HunterGC: Nadaraya-Watson kernel regression, GC" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterict"><img src="assets/card-ict.svg" alt="HunterICT: ICT liquidity and structure, any futures" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterkillshot"><img src="assets/card-killshot.svg" alt="HunterKillShot: liquidity sweep reversal, any futures" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterflare"><img src="assets/card-flare.svg" alt="HunterFlare: multi-confirmation EMA trend, any futures" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunter3bp"><img src="assets/card-3bp.svg" alt="Hunter3BP: 3-bar play, any futures" width="264"></a>
+  <a href="https://huntersalgo.com/strategies/hunterml"><img src="assets/card-ml.svg" alt="HunterML: machine-learning-tuned, two-sided, NQ" width="264"></a>
+</p>
 
 **[The Philosophers](https://huntersalgo.com/strategies/the-philosophers)** is the flagship: two session-based NQ and ES strategies for NinjaTrader 8, Shake.Plato for the New York open and Shake.Aristotle for the afternoon session, with ten ready-made templates. ShakeMyShaft developed them and I publish them. They are included in every plan. The backtest summary and its limitations are on the strategy page.
 
 The suite has 9 strategy listings and 10 NinjaTrader 8 programs. The Philosophers is one listing with two programs; the other eight listings are HunterML and seven rule-based systems. Every strategy runs on NinjaTrader 8. TradingView versions exist only for HunterBreakOut, HunterGC and HunterEMA, so check the strategy page before subscribing.
+
+<details>
+<summary><b>The same list as a table</b></summary>
 
 | Strategy | Approach | Markets |
 | --- | --- | --- |
@@ -36,6 +47,8 @@ The suite has 9 strategy listings and 10 NinjaTrader 8 programs. The Philosopher
 | [HunterKillShot](https://huntersalgo.com/strategies/hunterkillshot) | Liquidity sweep reversal | Any futures |
 | [HunterFlare](https://huntersalgo.com/strategies/hunterflare) | Multi-confirmation EMA trend | Any futures |
 | [Hunter3BP](https://huntersalgo.com/strategies/hunter3bp) | 3-bar play | Any futures |
+
+</details>
 
 ## Indicators
 
@@ -53,18 +66,22 @@ Every plan covers all strategies and all indicators on the same licence email.
 
 ## Evidence, and what kind it is
 
-Nothing linked here is a live trading record. Each package is labelled with what it actually is.
+Nothing linked here is a live trading record. This is every full-size template in the current set, not only the good ones.
 
-### One trade log to open first
+<p align="center">
+  <a href="https://github.com/HuntersAlgo/huntersalgo-results/tree/main/v32"><picture>
+    <source media="(max-width: 600px)" srcset="assets/results-v32-small.svg">
+    <img src="assets/results-v32.svg" alt="Bar chart of all 16 full-size V3.2 templates, hypothetical backtests from 1 May to 30 Oct 2026. Net on one contract runs from $39,930 for HunterFlare on GC down to $315 for HunterICT on YM." width="100%">
+  </picture></a>
+</p>
 
-[HunterFlare on GC, 2-minute bars, V3.2 template](https://github.com/HuntersAlgo/huntersalgo-results/blob/main/v32/hunterflare/hunterflare-gc-2min-trades.csv): 181 trades from 1 May to 30 Oct 2026, $39,930 net on one contract, profit factor 1.78, max drawdown $5,510.
-
-- **Best case, not typical.** It is the highest-net V3.2 template.
 - **In-sample.** The V3.2 settings were chosen on data that includes these six months, and V3.2 has no holdout year.
 - **No costs.** One contract, commission and slippage off. Commissions and slippage can reduce real returns.
-- **Hypothetical.** A Strategy Analyzer backtest on minute bars, not a live record.
+- **Hypothetical.** Strategy Analyzer backtests on minute bars, not a live record.
+- **Check it yourself.** Every bar has its [trade log and a figures table](https://github.com/HuntersAlgo/huntersalgo-results/blob/main/README.md). Start with [HunterFlare on GC](https://github.com/HuntersAlgo/huntersalgo-results/blob/main/v32/hunterflare/hunterflare-gc-2min-trades.csv): 181 trades, profit factor 1.78, max drawdown $5,510. It is the best case, not a typical one.
 
-### Published packages
+<details>
+<summary><b>All published packages</b></summary>
 
 | Published package | Kind of evidence | Scope | Files |
 | --- | --- | --- | --- |
@@ -73,6 +90,8 @@ Nothing linked here is a live trading record. Each package is labelled with what
 | V3.2 templates, 7 strategies (current set) | Strategy Analyzer backtests, one run per template, 1 May to 30 Oct 2026, each with summary screenshot and trade log.<br>**In-sample:** settings were chosen on data that includes these months; no holdout year. | NQ, ES, YM, GC<br>16 full-size and 16 micro templates, 32 trade logs | [Results page](https://huntersalgo.com/results) · [V3.2 trade logs](https://github.com/HuntersAlgo/huntersalgo-results/tree/main/v32) |
 | V3.1 templates, 7 strategies (previous set, still available) | Strategy Analyzer backtests, one run per template, 29 Mar to 30 Sep 2026 (inside the tuning window), each with summary screenshot and trade log.<br>**Tuned on:** Oct 2024 to Sep 2026.<br>**Selection:** Oct 2023 to Sep 2024 was not used for tuning but decided which templates were kept, so it is a check, not an unseen test. | NQ, ES, YM, GC<br>15 full-size and 15 micro templates, 30 trade logs | [Results page](https://huntersalgo.com/results) · per-strategy pages, e.g. [HunterKillShot](https://huntersalgo.com/strategies/hunterkillshot/results) |
 | HunterBreakOut, April 2026 | Historical Strategy Analyzer backtest with the template of that time | NQ, 1 Mar 2025 to 10 Apr 2026, 533 trades | [HunterBreakOut results](https://huntersalgo.com/strategies/hunterbreakout/results) |
+
+</details>
 
 All of these files are also in [huntersalgo-results](https://github.com/HuntersAlgo/huntersalgo-results), with column notes and a script to check them.
 
