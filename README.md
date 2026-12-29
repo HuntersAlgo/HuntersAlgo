@@ -23,22 +23,18 @@ I'm Hunter. HuntersAlgo is one person. I write the strategies, publish the test 
 
 **[The Philosophers](https://huntersalgo.com/strategies/the-philosophers)** is the flagship: two session-based NQ and ES strategies for NinjaTrader 8, Shake.Plato for the New York open and Shake.Aristotle for the afternoon session, with ten ready-made templates. ShakeMyShaft developed them and I publish them. They are included in every plan. The backtest summary and its limitations are on the strategy page.
 
-The suite has 13 strategy listings and 14 NinjaTrader 8 programs. The Philosophers is one listing with two programs; the other twelve listings are HunterML and eleven rule-based systems. Every strategy runs on NinjaTrader 8. TradingView versions exist only for the original five, so check the strategy page before subscribing.
+The suite has 9 strategy listings and 10 NinjaTrader 8 programs. The Philosophers is one listing with two programs; the other eight listings are HunterML and seven rule-based systems. Every strategy runs on NinjaTrader 8. TradingView versions exist only for HunterBreakOut, HunterGC and HunterEMA, so check the strategy page before subscribing.
 
 | Strategy | Approach | Markets |
 | --- | --- | --- |
 | [The Philosophers](https://huntersalgo.com/strategies/the-philosophers) | Two session-based strategies: Shake.Plato (New York open), Shake.Aristotle (afternoon). Developed by ShakeMyShaft | NQ, ES |
 | [HunterML](https://huntersalgo.com/strategies/hunterml) | Machine-learning-tuned, two-sided, session-aware | NQ |
 | [HunterBreakOut](https://huntersalgo.com/strategies/hunterbreakout) | Band breakout | NQ, ES |
-| [HunterNova](https://huntersalgo.com/strategies/hunternova) | Momentum | NQ, ES |
 | [HunterEMA](https://huntersalgo.com/strategies/hunterema) | EMA crossover | NQ, ES |
 | [HunterGC](https://huntersalgo.com/strategies/huntergc) | Nadaraya-Watson kernel regression | GC |
-| [HunterSI](https://huntersalgo.com/strategies/huntersi) | Calibrated for silver futures | SI |
-| [HunterORB](https://huntersalgo.com/strategies/hunterorb) | Opening range breakout | Any futures |
 | [HunterICT](https://huntersalgo.com/strategies/hunterict) | ICT liquidity and structure | Any futures |
 | [HunterKillShot](https://huntersalgo.com/strategies/hunterkillshot) | Liquidity sweep reversal | Any futures |
 | [HunterFlare](https://huntersalgo.com/strategies/hunterflare) | Multi-confirmation EMA trend | Any futures |
-| [HunterASO](https://huntersalgo.com/strategies/hunteraso) | Absolute Strength Oscillator momentum | Any futures |
 | [Hunter3BP](https://huntersalgo.com/strategies/hunter3bp) | 3-bar play | Any futures |
 
 ## Indicators
@@ -80,13 +76,13 @@ Nothing linked here is a live trading record. Each package is labelled with what
 
 All of these files are also in [huntersalgo-results](https://github.com/HuntersAlgo/huntersalgo-results), with column notes and a script to check them.
 
-Seven strategies have published V3.2 and V3.1 results: HunterKillShot, HunterEMA, HunterFlare, HunterICT, Hunter3BP, HunterGC and HunterBreakOut. HunterNova, HunterSI, HunterORB and HunterASO ship in the suite but have no published result package: ASO's tuned settings lost money in the year held back from tuning, and the other three are still going through the same test. The results page lists them as in development instead of showing figures.
+Seven strategies have published V3.2 and V3.1 results: HunterKillShot, HunterEMA, HunterFlare, HunterICT, Hunter3BP, HunterGC and HunterBreakOut.
 
 Replay and backtest results are hypothetical. They are prepared with hindsight and cannot fully model slippage, partial fills, latency or gap days. Read the [methodology](https://huntersalgo.com/methodology), the [backtesting vs live guide](https://huntersalgo.com/guides/backtesting-vs-live-trading-results) and the [disclosures](https://huntersalgo.com/disclosures) next to any figure.
 
 ## How a strategy gets built
 
-1. Write a hypothesis to test on NQ, ES, GC or SI.
+1. Write a hypothesis to test on NQ, ES or GC.
 2. Prototype it in NinjaScript.
 3. Run it through the Strategy Analyzer across multiple regimes.
 4. Paper-trade it on the broker connection planned for live use.
