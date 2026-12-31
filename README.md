@@ -109,16 +109,24 @@ Replay and backtest results are hypothetical. They are prepared with hindsight a
 
 More on the engineering: [methodology](https://huntersalgo.com/methodology) · [changelog](https://huntersalgo.com/changelog) · [blog](https://huntersalgo.com/blog) · [guides](https://huntersalgo.com/guides) · [trading tools](https://huntersalgo.com/tools)
 
-Product source is private. Strategies and indicators ship as compiled NinjaScript assemblies.
+The source of the paid products is private. Those strategies and indicators ship as compiled NinjaScript assemblies.
 
 ## Public repositories
 
-Nothing here contains strategy or indicator source. These are the files and write-ups that are safe to read in the open.
+None of these contain source from the paid strategies or indicators. The free tools are open source, so you can read the code before you run it.
+
+**Free tools**
+
+- [no-repaint-honesty-kit](https://github.com/HuntersAlgo/no-repaint-honesty-kit): a TradingView indicator that draws a repainting signal next to its honest version, plus a backtest check with a NinjaTrader port.
+- [hunter-replay-loader](https://github.com/HuntersAlgo/hunter-replay-loader): a NinjaTrader 8 AddOn that downloads many days of Market Replay in one go. NinjaTrader does not support the method it uses, so read the notes first.
+- [ibvp-nt8](https://github.com/HuntersAlgo/ibvp-nt8): an Initial Balance volume profile for NinjaTrader 8, in one file.
+- [risk-calculators](https://github.com/HuntersAlgo/risk-calculators): the arithmetic behind the free calculators on the site, with tests.
+
+**Test files and guides**
 
 - [huntersalgo-results](https://github.com/HuntersAlgo/huntersalgo-results): the published test files, a check that recounts every trade log against its stated figures on pull requests and pushes to main, and charts that rebuild the HunterML summary figures. All hypothetical.
 - [hunterstrike-playbook](https://github.com/HuntersAlgo/hunterstrike-playbook): how to read and trade the HunterStrike levels, with chart examples.
 - [huntersalgo-setup](https://github.com/HuntersAlgo/huntersalgo-setup): setup guide, FAQ and changelog.
-- [risk-calculators](https://github.com/HuntersAlgo/risk-calculators): the arithmetic behind the free calculators on the site, with tests.
 
 ## Setup and support
 
